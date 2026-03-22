@@ -1,0 +1,10 @@
+{
+  "server": {
+    "port": "8080",
+    "mode": "debug"
+  },
+  "logging": {
+    "level": "info",
+    "filename": "./logs/app.log"
+  }
+}
